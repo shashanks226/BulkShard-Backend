@@ -1,5 +1,6 @@
 import app from "./app.js";
 import { env } from "./config/env.js";
+// import "dotenv/config";
 import { connectDatabase } from "./config/db.js";
 import { logInfo, logError } from "./utils/logger.js";
 

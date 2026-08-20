@@ -10,7 +10,11 @@ import { errorHandler } from "./middleware/error.middleware.js";
 const app = express();
 
 // Security and logging middleware
-app.use(cors());
+app.use(
+  cors({
+    origin: process.env.CLIENT_URL,
+  }),
+);
 app.use(helmet());
 app.use(morgan("dev"));
 
